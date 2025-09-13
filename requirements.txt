@@ -1,0 +1,17 @@
+
+### 📜 requirements.txt
+
+```
+pandas
+matplotlib
+fpdf
+```
+
+---
+
+✅ With this file in your repo, anyone can install dependencies in one go:
+
+bash
+pip install -r requirements.txt
+
+
